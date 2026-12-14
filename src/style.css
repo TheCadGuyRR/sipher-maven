@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+html, body, #game { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #111619; }
+body { color: #e5e7db; font-family: Arial, sans-serif; }
+canvas { display: block; cursor: crosshair; }
